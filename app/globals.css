@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #0B84D8;
+  --dark-color: #063B66;
+  --bg-color: #FFFFFF;
+  --text-light: #F4F4F5;
+  --text-dark: #18181B;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* MedHawk Signature Simple Blue Background Theme */
+.bg-medhawk-dark {
+  background-color: #0062e0;
+}
+
+.bg-medhawk-gradient {
+  background-color: #0062e0;
+}
